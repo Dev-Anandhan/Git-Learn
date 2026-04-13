@@ -3,6 +3,7 @@
 Welcome to my GitHub Learning Environment! 🚀  
 This repository is a structured space where I practice, experiment, and improve my development skills.
 
+
 ---
 
 ## 🎯 Purpose
@@ -28,7 +29,8 @@ This repository is a structured space where I practice, experiment, and improve 
 - Git & GitHub  
 - JavaScript / Python  
 - HTML, CSS  
-- React  
+- React
+- node.js
 
 ---
 
